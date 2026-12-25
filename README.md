@@ -114,9 +114,3 @@ Seluruh screenshot hasil implementasi aplikasi tersedia di folder `screenshots/`
 | `05-dashboard-admin.png` | Dashboard admin dan detail laporan |
 | `06-edit-data.png` | Halaman edit data laporan |
 
-## Referensi
-
-- PHP Manual: https://www.php.net/manual/id/
-- PDO dan Prepared Statements: https://www.php.net/manual/id/book.pdo.php
-- MDN Web Docs (HTML, CSS, JavaScript): https://developer.mozilla.org/
-- Font Plus Jakarta Sans (Google Fonts): https://fonts.google.com/specimen/Plus+Jakarta+Sans
